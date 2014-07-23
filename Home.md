@@ -1,1 +1,29 @@
-Welcome to the commandblockerultimate wiki!
+# Welcome to the CommandBlockerUltimate wiki!
+CommandBlockerUltimate is a plugin for Spigot and BungeeCord, which allows to block players from executing commands and can also block tab-completion! Yup, that's actually it.
+
+## Features
+_Note: Features marked with `^` are only available on Spigot/Bukkit_
+* Can block any command you wish!
+* Can optionally block tab-completion with different modes available!
+* Fully **configurable**! <sup>Requires Yamler for some features to work</sup>
+  - All **messages** output to the user are configurable!<sup>To the extent permitted by common sense</sup>
+  - **Target commands** can be configured!
+  - The bypass **permission node** is configurable for some unknown reason! (Send me your story ideas!)
+* Automatic alias resolving! (e.g. if you add `msg`, `bukkit:msg` and `tell` will be blocked too!) <sup>[limited](#small-print)</sup>
+* Works on BungeeCord <sup>[limited](#small-print)</sup> and Spigot!
+* Open-source!
+* Doesn't contain any nuts!
+
+## Getting help
+If you have a problem with this plugin and are unable to resolve it yourself, you can try joining [#lit on irc.spi.gt](http://irc.spi.gt/iris/?channels=lit). Once there, ask your question and patiently wait for a reply. If you don't get a reply in IRC, you can always send the author an email to the address provided on his [GitHub profile](https://github.com/_xxyy), [send him a tweet](https://twitter.com/_xxyy) (if it's something basic) or open an issue on GitHub (if it's complicated or the other ways of communication don't work).
+
+If you know a feature this plugin needs, please feel free to open an issue on GitHub. If you already have an implementation, a pull request is also appreciated. (I will also pull small fixes like typos!)
+
+## Small print
+Above features are almost too good to be true, right? To make sure that you don't get severely injured because you're so exited for the features, we have **intentionally**<sup>Yup, totally intentionally!!</sup> added some limitations to above features!
+* You need [ProtocolLib](http://j.nowak-at.net/plib) if you want to block tab-completion on Spigot/Bukkit.
+* You need Yamler ([Bungee](http://www.spigotmc.org/resources/yamler.315/)|[Bukkit/Spigot](http://dev.bukkit.org/bukkit-plugins/yamler)) for the configuration files to work on BungeeCord. If you're using Bukkit/Spigot, it is also hugely recommended, since it has advanced features such as automatically adding new config options and more!
+* When used on Spigot, the plugin can't resolve aliases of BungeeCord commands and vice-versa.
+* When used on BungeeCord, the plugin **cannot remove completions of Spigot/Bukkit commmands**. This is currently not possible with BungeeCord, so you have to use the Spigot/Bukkit version if you want to remove completions of Spigot commands. This obviously doesn't work the other way round either. <sup>TODO: More info</sup>
+* This plugin does not contain cake or cookies since the underlying technology hasn't evolved far enough yet. Sorry about that.
+
