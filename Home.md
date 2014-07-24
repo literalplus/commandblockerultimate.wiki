@@ -34,7 +34,7 @@ If you have a problem with this plugin and are unable to resolve it yourself, yo
 
 If you know a feature this plugin needs, please feel free to open an issue on GitHub. If you already have an implementation, a pull request is also appreciated. (I will also pull small fixes like typos!)
 
-## [Installation](https://github.com/xxyy/commandblockerultimate/wiki/Installation)
+## [Installation <sup>Yes, that's a clickable link.</sup>](https://github.com/xxyy/commandblockerultimate/wiki/Installation)
 
 ## Small print
 Above features are almost too good to be true, right? To make sure that you don't get severely injured because you're so exited for the features, we have **intentionally**<sup>Yup, totally intentionally!!</sup> added some limitations to above features!
