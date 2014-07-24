@@ -1,8 +1,7 @@
 # Welcome to the CommandBlockerUltimate wiki!
-CommandBlockerUltimate is a plugin for Spigot and BungeeCord, which allows to block players from executing commands and can also block tab-completion! Yup, that's actually it.
+CommandBlockerUltimate is a plugin for Bukkit and BungeeCord, which allows to block players from executing commands and can also block tab-completion! Yup, that's actually it.
 
 ## Features
-_Note: Features marked with `^` are only available on Spigot/Bukkit_
 * Can block any command you wish!
 * Can optionally block tab-completion with different modes available!
 * Fully **configurable**! <sup>Requires Yamler for some features to work</sup>
@@ -15,7 +14,7 @@ _Note: Features marked with `^` are only available on Spigot/Bukkit_
 * Doesn't contain any nuts!
 
 ## Commands
-### Spigot/Bukkit
+### Bukkit
 #### /cbu
 Allows to display the plugin version and reload the configuration file.
 Example usages: `/cbu reloadcfg` `/cbu`
@@ -35,9 +34,8 @@ If you know a feature this plugin needs, please feel free to open an issue on Gi
 
 ## Small print
 Above features are almost too good to be true, right? To make sure that you don't get severely injured because you're so exited for the features, we have **intentionally**<sup>Yup, totally intentionally!!</sup> added some limitations to above features!
-* You need [ProtocolLib](http://j.nowak-at.net/plib) if you want to block tab-completion on Spigot/Bukkit.
+* You need [ProtocolLib](http://j.nowak-at.net/plib) if you want to block tab-completion on Bukkit.
 * You need Yamler ([Bungee](http://www.spigotmc.org/resources/yamler.315/)|[Bukkit/Spigot](http://dev.bukkit.org/bukkit-plugins/yamler)) for the configuration files to work on BungeeCord. If you're using Bukkit/Spigot, it is also hugely recommended, since it has advanced features such as automatically adding new config options and more!
-* When used on Spigot, the plugin can't resolve aliases of BungeeCord commands and vice-versa.
-* When used on BungeeCord, the plugin **cannot remove completions of Spigot/Bukkit commmands**. This is currently not possible with BungeeCord, so you have to use the Spigot/Bukkit version if you want to remove completions of Spigot commands. This obviously doesn't work the other way round either. <sup>TODO: More info</sup>
+* When used on Bukkit, the plugin can't resolve aliases of BungeeCord commands and vice-versa.
+* When used on BungeeCord, the plugin **cannot remove completions of Bukkit commmands**. This is currently not possible with BungeeCord, so you have to use the Bukkit version if you want to remove completions of Bukkitcommands. This obviously doesn't work the other way round either. ([Read more here](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F))
 * This plugin does not contain cake or cookies since the underlying technology hasn't evolved far enough yet. Sorry about that.
-
