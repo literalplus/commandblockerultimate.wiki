@@ -17,10 +17,12 @@ CommandBlockerUltimate is a plugin for Bukkit and BungeeCord, which allows to bl
 ### Bukkit
 #### /cbu
 Allows to display the plugin version and reload the configuration file.
+
 Example usages: `/cbu reloadcfg` `/cbu`
 ### BungeeCord
 #### /gcbu
 Allows to display the plugin version and reload the configuration file.
+
 Example usages: `/gcbu reloadcfg` `/gcbu`
 
 ## Permissions
