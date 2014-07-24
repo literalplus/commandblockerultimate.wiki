@@ -5,7 +5,7 @@ Please begin by choosing on what platform you want to install the plugin on. ([W
 ## Installation on Spigot
 While Spigot is the recommended server software, this plugin will also work on CraftBukkit and forks (untested!)
 
-- **Step 1.** Install dependencies (if you don't have them already :P)
+- **Step 1.** Install dependencies (if you don't have them already :P) <a name="yamler"></a>
   - [Click here to download Yamler](http://dev.bukkit.org/bukkit-plugins/yamler) (Configuration framework)
   - *(optional)* [Click here to download ProtocolLib](http://j.nowak-at.net/plib) (Only required if you want to block tab-completion too <sup>(recommended)</sup>)
 - **Step 2.** Download the plugin
