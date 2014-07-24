@@ -2,6 +2,8 @@ Please proceed reading if you wish to install the CommandBlockerUltimate plugin 
 
 Please begin by choosing on what platform you want to install the plugin on. ([What do I choose?](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F))
 
+Make sure to inform yourself about the plugin's [limitations](https://github.com/xxyy/commandblockerultimate/wiki#small-print) before installing.
+
 ## Installation on Spigot
 While Spigot is the recommended server software, this plugin will also work on CraftBukkit and forks (untested!)
 
