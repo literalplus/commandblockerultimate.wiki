@@ -1,9 +1,9 @@
 # Introduction
 To help you choose which platform to install the plugin on, this page provides a short overview of advantages and disadvantages of either one.
 
-*If you do not know what BungeeCord is or don't have it installed, just install the plugin on your Bukkit or Spigot server and ignore this page.*
+*If you do not know what BungeeCord is or don't have it installed, just install the plugin on your Bukkit server and ignore this page.*
 
-It is also possible to install the plugin on **both** your BungeeCord proxy and backend (read: Spigot or CraftBukkit) servers.
+It is also possible to install the plugin on **both** your BungeeCord proxy and backend (read: Bukkit) servers.
 
 # BungeeCord *and* Bukkit
 This option runs the plugin on both your BungeeCord proxy server and your Bukkit-based servers. You have to install it everywhere.
