@@ -7,3 +7,4 @@
 - [:exclamation: report an issue](https://github.com/xxyy/commandblockerultimate/issues/new)
 - [:bird: twitter](https://twitter.com/_xxyy)
 - [:pushpin: spigot resource](http://www.spigotmc.org/resources/command-blocker-ultimate.296/)
+- [:question: faq](https://github.com/xxyy/commandblockerultimate/wiki/Frequently-Asked-Questions)
