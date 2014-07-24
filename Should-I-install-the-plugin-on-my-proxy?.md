@@ -1,10 +1,11 @@
+# Introduction
 To help you choose which platform to install the plugin on, this page provides a short overview of advantages and disadvantages of either one.
 
 *If you do not know what BungeeCord is or don't have it installed, just install the plugin on your Bukkit or Spigot server and ignore this page.*
 
 It is also possible to install the plugin on **both** your BungeeCord proxy and backend (read: Spigot or CraftBukkit) servers.
 
-# Both
+# BungeeCord *and* Bukkit
 This option runs the plugin on both your BungeeCord proxy server and your Bukkit-based servers. You have to install it everywhere.
 **This is recommended if you have to block BungeeCord commands and Bukkit commands.**
 
@@ -18,7 +19,7 @@ This option runs the plugin on both your BungeeCord proxy server and your Bukkit
 
 ***
 
-# Spigot/CraftBukkit
+# Only Bukkit
 This option runs the plugin on each of your Bukkit-based separately. You have to install it for every one and the configuration file needs to be updated on all servers (Note: If you have Linux, you may use [symlinks](https://en.wikipedia.org/wiki/Symbolic_link)). 
 **This is recommended if you only have to block Bukkit commands.**
 
@@ -33,7 +34,7 @@ This option runs the plugin on each of your Bukkit-based separately. You have to
 
 ***
 
-# BungeeCord
+# Only BungeeCord
 This option runs the plugin once on your BungeeCord proxy. You have to install and configure it once. This is only intended to block BungeeCord commands (that works fine) - Bukkit commands can be blocked in a **very, very limited** fashion since BungeeCord does not provide the necessary API.
 **This is recommended if you only need to block BungeeCord commands.**
 
