@@ -1,8 +1,10 @@
 Please proceed reading if you wish to install the CommandBlockerUltimate plugin on your server. The installation process is divided into just a few simple steps. 
 
-Please begin by choosing on what platform you want to install the plugin on. ([What do I choose?](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F))
+If you're running a [BungeeCord](https://github.com/SpigotMC/BungeeCord) proxy server, in some cases it might be helpful to install your plugin there too. Please read [this article](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F) for more info on how it works.
 
 Make sure to inform yourself about the plugin's [limitations](https://github.com/xxyy/commandblockerultimate/wiki#small-print) before installing.
+
+Unlike most plugins, you can install this plugin's JAR on **both BungeeCord and Bukkit-based** servers. The installation process is slightly different though.
 
 ## Installation on Spigot
 While Spigot is the recommended server software, this plugin will also work on CraftBukkit and forks (untested!)
