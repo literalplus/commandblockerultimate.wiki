@@ -6,6 +6,9 @@ Please follow the [installation guide](https://github.com/xxyy/commandblockerult
 ## How can I get support?
 Please follow [these instructions](https://github.com/xxyy/commandblockerultimate/wiki#getting-help).
 
+## Is there a bypass permission?
+Yes, there is. You can configure it in your `config.yml` for Spigot and BungeeCord. The default is `cmdblocker.bypass`. Anyone having that permission can use and tab-complete blocked commands normally.
+
 # Problems
 
 ## Bukkit: Tab-completion is working on blocked commands for normal users!
