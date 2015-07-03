@@ -22,3 +22,6 @@ Example:
 ![Screenshot of the errror message](https://raw.githubusercontent.com/xxyy/commandblockerultimate/master/assets/images/command-map-error.png)
 
 A plugin you have installed or your server software (I recommend [Spigot](https://spigotmc.org/)) uses a different command list than CraftBukkit/Spigot. If you [file an issue](https://github.com/xxyy/commandblockerultimate/issues) with your server log, (use [Pastebin](https://pastebin.com/)!) I may add support for your setup. 
+
+## I got an unlisted error message, help!
+Please [file an issue](https://github.com/xxyy/commandblockerultimate/issues) with your server log, server version and plugin list and I'll take a look at it.
