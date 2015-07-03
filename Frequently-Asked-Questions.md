@@ -16,3 +16,9 @@ You probably got an error message in your console asking you to get [ProtocolLib
 
 ## Tab-completion and execution of blocked commands are still working!
 Please make sure that you don't have the bypass permission (Config: `bypass-permission`; default: `cmdblock.bypass`) when testing.
+
+## Bukkit: "Detected non-standard command map"
+Example:
+![Screenshot of the errror message](https://raw.githubusercontent.com/xxyy/commandblockerultimate/master/assets/images/command-map-error.png)
+
+A plugin you have installed or your server software (I recommend [Spigot](https://spigotmc.org/)) uses a different command list than CraftBukkit/Spigot. If you [file an issue](https://github.com/xxyy/commandblockerultimate/issues) with your server log, (use [Pastebin](https://pastebin.com/)!) I may add support for your setup. 
