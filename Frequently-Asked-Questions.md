@@ -19,9 +19,20 @@ Please make sure that you don't have the bypass permission (Config: `bypass-perm
 
 ## Bukkit: "Detected non-standard command map"
 Example:
-![Screenshot of the errror message](https://raw.githubusercontent.com/xxyy/commandblockerultimate/master/assets/images/command-map-error.png)
+![Screenshot of the error message](https://raw.githubusercontent.com/xxyy/commandblockerultimate/master/assets/images/command-map-error.png)
 
 A plugin you have installed or your server software (I recommend [Spigot](https://spigotmc.org/)) uses a different command list than CraftBukkit/Spigot. If you [file an issue](https://github.com/xxyy/commandblockerultimate/issues) with your server log, (use [Pastebin](https://pastebin.com/)!) I may add support for your setup. 
+
+## BungeeCord: Cannot block /? (error message in console)
+You need to quote the question mark in your configuration file. Here's an example of a working configuration: (`plugins/CommandBlockerUltimate/config.yml`)
+
+````yaml
+target-commands:
+- help
+- plugins
+- version
+- '?'
+````
 
 ## I got an unlisted error message, help!
 Please [file an issue](https://github.com/xxyy/commandblockerultimate/issues) with your server log, server version and plugin list and I'll take a look at it.
