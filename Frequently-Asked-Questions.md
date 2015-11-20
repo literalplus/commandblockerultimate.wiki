@@ -23,7 +23,7 @@ Example:
 
 A plugin you have installed or your server software (I recommend [Spigot](https://spigotmc.org/)) uses a different command list than CraftBukkit/Spigot. If you [file an issue](https://github.com/xxyy/commandblockerultimate/issues) with your server log, (use [Pastebin](https://pastebin.com/)!) I may add support for your setup. 
 
-## BungeeCord: Cannot block /? (error message in console)
+## annot block /? (error message in console)
 You need to quote the question mark in your configuration file. Here's an example of a working configuration: (`plugins/CommandBlockerUltimate/config.yml`)
 
 ````yaml
