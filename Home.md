@@ -36,6 +36,8 @@ If you know a feature this plugin needs, please feel free to open an issue on Gi
 
 ## [Installation <sup>Yes, that's a clickable link.</sup>](https://github.com/xxyy/commandblockerultimate/wiki/Installation)
 
+## [Frequently Asked Questions <sup>Yes, that's a clickable link.</sup>](https://github.com/xxyy/commandblockerultimate/wiki/Frequently-Asked-Questions)
+
 ## Small print
 Above features are almost too good to be true, right? To make sure that you don't get severely injured because you're so exited for the features, we have **intentionally**<sup>Yup, totally intentionally!!</sup> added some limitations to above features!
 * You need [ProtocolLib](http://j.nowak-at.net/plib) if you want to block tab-completion on Bukkit.
