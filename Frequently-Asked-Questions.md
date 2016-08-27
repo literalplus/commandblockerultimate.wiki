@@ -34,5 +34,9 @@ target-commands:
 - '?'
 ````
 
+## java.lang.ClassCastException: java.util.LinkedHashSet cannot be cast to java.util.List
+
+If you encounter this error, your configuration file may have gotten corrupted. This should not normally happen, but if it does, first try removing any `!!set` statements from your config. If that does not work, move your config file to a different location and regenerate it from scratch.([details](https://www.spigotmc.org/threads/command-blocker-ultimate.9602/page-3#post-1860607))
+
 ## I got an unlisted error message, help!
 Please [file an issue](https://github.com/xxyy/commandblockerultimate/issues) with your server log, server version and plugin list and I'll take a look at it.
