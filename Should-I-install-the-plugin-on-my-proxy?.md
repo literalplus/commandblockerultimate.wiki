@@ -44,7 +44,5 @@ This option runs the plugin once on your BungeeCord proxy. You have to install a
 
 ## Disadvantages
 - Cannot figure out Bukkit commands' aliases (this means if you block `/tell`, you need to block `/msg` too)
-- **Cannot block Bukkit's tab-complete suggestions**
-  - This means that if someone types `/h``TAB`, /help will be in the suggestion list even if it is blocked!
 - Individual servers can't have separate configurations
 - Permission system is more difficult to use
