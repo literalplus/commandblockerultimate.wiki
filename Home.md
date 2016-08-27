@@ -30,7 +30,7 @@ Example usages: `/gcbu reloadcfg` `/gcbu`
 - `cmdblock.bypass`: <sup>configurable</sup> Allows to execute and tab-complete blocked commands.
 
 ## Getting help
-If you have a problem with this plugin and are unable to resolve it yourself, you can try joining [#lit on irc.spi.gt](http://irc.spi.gt/iris/?channels=lit). Once there, ask your question and patiently wait for a reply. If you don't get a reply in IRC, you can always send the author an email to the address provided on his [GitHub profile](https://github.com/xxyy), [send him a tweet](https://twitter.com/_xxyy) (if it's something basic) or open an issue on GitHub (if it's complicated or the other ways of communication don't work).
+If you have a problem with this plugin and are unable to resolve it yourself, open an issue on GitHub ('issues' link above) with the plugin version, server software and version, complete server log, configuration file and any other information that could be helpful. Try to describe the problem and what you did for it to occur as closely and precisely as possible.
 
 If you know a feature this plugin needs, please feel free to open an issue on GitHub. If you already have an implementation, a pull request is also appreciated. (I will also pull small fixes like typos!)
 
