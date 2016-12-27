@@ -4,13 +4,13 @@ CommandBlockerUltimate is a plugin for Bukkit and BungeeCord, which allows to bl
 ## Features
 * Can block any command you wish!
 * Can optionally block tab-completion with different modes available!
-* Fully **configurable**! <sup>Requires Yamler for some features to work</sup>
-  - All **messages** output to the user are configurable!<sup>To the extent permitted by common sense</sup>
-  - **Target commands** can be configured!
-  - The bypass **permission node** is configurable for some unknown reason! (Send me your story ideas!)
+* Fully *configurable*!
+  - All *messages* output to the user are configurable!<sup>To the extent permitted by common sense</sup>
+  - *Target commands* can be configured! (wow!)
+  - The bypass *permission node* is configurable for some unknown reason! (Send me your use cases!)
 * Automatic alias resolving! (e.g. if you add `msg`, `bukkit:msg` and `tell` will be blocked too!) <sup>[limited](#small-print)</sup>
-* Works on BungeeCord <sup>[limited](#small-print)</sup> and Spigot!
-* Open-source!
+* Works on BungeeCord and Spigot!
+* Free Software
 * Doesn't contain any nuts!
 
 ## Commands
@@ -27,16 +27,16 @@ Example usages: `/gcbu reloadcfg` `/gcbu`
 
 ## Permissions
 - `cmdblock.admin`: Allows usage of `/cbu` or `gcbu`.
-- `cmdblock.bypass`: <sup>configurable</sup> Allows to execute and tab-complete blocked commands.
+- `cmdblock.bypass`: Allows to execute and tab-complete blocked commands. Note that this permission's name can be changed in the configuration.
 
 ## Getting help
-If you have a problem with this plugin and are unable to resolve it yourself, open an issue on GitHub ('issues' link above) with the plugin version, server software and version, complete server log, configuration file and any other information that could be helpful. Try to describe the problem and what you did for it to occur as closely and precisely as possible.
+If you have a problem with this plugin and are unable to resolve it yourself, [open an issue on GitHub](https://github.com/xxyy/commandblockerultimate/issues) with the plugin version, server software and version, complete server log, configuration file and any other information that could be helpful. Try to describe the problem and what you did for it to occur as closely and precisely as possible.
 
 If you know a feature this plugin needs, please feel free to open an issue on GitHub. If you already have an implementation, a pull request is also appreciated. (I will also pull small fixes like typos!)
 
-## [Installation <sup>Yes, that's a clickable link.</sup>](https://github.com/xxyy/commandblockerultimate/wiki/Installation)
+## [Installation](https://github.com/xxyy/commandblockerultimate/wiki/Installation)
 
-## [Frequently Asked Questions <sup>Yes, that's a clickable link.</sup>](https://github.com/xxyy/commandblockerultimate/wiki/Frequently-Asked-Questions)
+## [Frequently Asked Questions](https://github.com/xxyy/commandblockerultimate/wiki/Frequently-Asked-Questions)
 
 ## Small print
 Above features are almost too good to be true, right? To make sure that you don't get severely injured because you're so exited for the features, we have *intentionally* added some limitations to above features!
