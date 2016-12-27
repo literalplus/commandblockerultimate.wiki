@@ -39,9 +39,9 @@ If you know a feature this plugin needs, please feel free to open an issue on Gi
 ## [Frequently Asked Questions <sup>Yes, that's a clickable link.</sup>](https://github.com/xxyy/commandblockerultimate/wiki/Frequently-Asked-Questions)
 
 ## Small print
-Above features are almost too good to be true, right? To make sure that you don't get severely injured because you're so exited for the features, we have **intentionally**<sup>Yup, totally intentionally!!</sup> added some limitations to above features!
+Above features are almost too good to be true, right? To make sure that you don't get severely injured because you're so exited for the features, we have *intentionally* added some limitations to above features!
 * You need [ProtocolLib](http://j.nowak-at.net/plib) if you want to block tab-completion on Bukkit.
 * You need Yamler ([Bungee](http://www.spigotmc.org/resources/yamler.315/)|[Bukkit](http://dev.bukkit.org/bukkit-plugins/yamler)) for the configuration files to work on BungeeCord. If you're using Bukkit, it is also hugely recommended, since it has advanced features such as automatically adding new config options and more!
 * When used on Bukkit, the plugin can't resolve aliases of BungeeCord commands and vice-versa.
-* When used on BungeeCord, the plugin **cannot remove completions of Bukkit commmands**. This is currently not possible with BungeeCord, so you have to use the Bukkit version if you want to remove completions of Bukkit commands. This obviously doesn't work the other way round either. ([Read more here](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F))
+* When used on BungeeCord, the plugin *cannot resolve completions of Bukkit commmands*. This is currently not possible with BungeeCord, so you have to use the Bukkit version if you want to remove completions of Bukkit commands. This obviously doesn't work the other way round either. ([Read more here](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F))
 * This plugin does not contain cake or cookies since the underlying technology hasn't evolved far enough yet. Sorry about that.
