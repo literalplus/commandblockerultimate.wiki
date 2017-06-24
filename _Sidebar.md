@@ -1,9 +1,9 @@
 ## Links
-- [:earth_americas: wiki](https://github.com/xxyy/commandblockerultimate/wiki/)
-- [:construction: development builds](http://ci.nowak-at.net/job/public~cmdblkult/)
-- [:page_facing_up: source](https://github.com/xxyy/commandblockerultimate)
-- [:bar_chart: plugin metrics](http://mcstats.org/plugin/CommandBlockerUltimate)
+- [:earth_americas: Wiki](https://github.com/xxyy/commandblockerultimate/wiki/)
+- [:construction: Development Builds](http://ci.nowak-at.net/job/public~cmdblkult/)
+- [:page_facing_up: Source](https://github.com/xxyy/commandblockerultimate)
+- [:bar_chart: Plugin Metrics](http://mcstats.org/plugin/CommandBlockerUltimate)
 - **[:exclamation: report an issue](https://github.com/xxyy/commandblockerultimate/issues/new)**
-- [:bird: twitter](https://twitter.com/_xxyy)
-- [:pushpin: spigot resource](http://www.spigotmc.org/resources/command-blocker-ultimate.296/)
-- [:question: faq](https://github.com/xxyy/commandblockerultimate/wiki/Frequently-Asked-Questions)
+- [:bird: Twitter](https://twitter.com/_xxyy)
+- [:pushpin: Spigot Resource](http://www.spigotmc.org/resources/command-blocker-ultimate.296/)
+- [:question: FaQ](https://github.com/xxyy/commandblockerultimate/wiki/Frequently-Asked-Questions)
