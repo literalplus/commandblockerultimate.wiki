@@ -23,7 +23,7 @@ While Spigot is the recommended server software, this plugin will also work on C
   - When you're done editing, you can either restart or reload your server or just use the built-in command `/cbu reloadcfg` <sup>(recommended)</sup>.
 
 ## Installation on BungeeCord
-Please make sure to have read [this page](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F) to make sure you have correctly understood what the BungeeCord plugin does and what it **doesn't**. (It can for example **not** easily block tab-completion for Bukkit commands!)
+Please make sure to have read [this page](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F) to make sure you have correctly understood what the BungeeCord plugin does and what it **doesn't**. (It can for example **not** block aliases for Bukkit commands!)
 
 - **Step 1.** Install the one and only dependency (if you don't have it already :P)
   - *(required)* [Click here to download Yamler](http://www.spigotmc.org/resources/yamler.315/) (Configuration framework)
