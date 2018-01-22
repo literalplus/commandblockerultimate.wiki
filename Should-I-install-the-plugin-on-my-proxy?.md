@@ -20,7 +20,7 @@ This option runs the plugin on both your BungeeCord proxy server and your Bukkit
 ***
 
 # Only Bukkit
-This option runs the plugin on each of your Bukkit-based separately. You have to install it for every one and the configuration file needs to be updated on all servers (Note: If you have Linux, you may use [symlinks](https://en.wikipedia.org/wiki/Symbolic_link)). 
+This option runs the plugin on each of your Bukkit-based separately. You have to install it for every one and the configuration file needs to be updated on all servers (Note: If you're running GNU/Linux or something similar, you could use [symlinks](https://en.wikipedia.org/wiki/Symbolic_link)). 
 **This is recommended if you only have to block Bukkit commands.**
 
 ## Advantages
