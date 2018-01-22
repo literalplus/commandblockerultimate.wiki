@@ -1,1 +1,1 @@
-CommandBlockerUltimate wiki. Copyright © 2014-2016 CommandBlockerUltimate wiki contributors.
+CommandBlockerUltimate wiki. Copyright © 2014-2018 CommandBlockerUltimate wiki contributors.
