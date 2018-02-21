@@ -9,11 +9,11 @@ Unlike most plugins, you can install this plugin's JAR on **both BungeeCord and 
 ## Installation on Spigot
 While Spigot is the recommended server software, this plugin will also work on CraftBukkit and forks (untested!)
 
-- **Step 1.** Install dependencies (if you don't have them already :P) <a name="yamler"></a>
-  - [Click here to download Yamler](http://dev.bukkit.org/bukkit-plugins/yamler) (Configuration framework)
-  - *(optional)* [Click here to download ProtocolLib](http://j.nowak-at.net/plib) (Only required if you want to block tab-completion too <sup>(recommended)</sup>)
+- **Step 1.** Install dependencies (if you don't have them already) <a name="yamler"></a>
+  - [Click here to download Yamler](https://www.spigotmc.org/resources/yamler.315/) (Configuration framework)
+  - *(optional)* [Click here to download ProtocolLib](https://j.l1t.li/plib) (Only required if you want to block tab-completion too <sup>(recommended)</sup>)
 - **Step 2.** Download the plugin
-  - [Please find the download link here](http://www.spigotmc.org/resources/command-blocker-ultimate.296/)
+  - [Please find the download link here](https://www.spigotmc.org/resources/command-blocker-ultimate.296/)
   - The downloaded file will be named something like `CommandBlockerUltimate-(version).jar` and can also be used for BungeeCord (see below).
 - **Step 3.** Install the plugin into your server's `plugins` folder
 - **Step 4.** Adjust the configuration file to fit your needs
@@ -26,9 +26,9 @@ While Spigot is the recommended server software, this plugin will also work on C
 Please make sure to have read [this page](https://github.com/xxyy/commandblockerultimate/wiki/Should-I-install-the-plugin-on-my-proxy%3F) to make sure you have correctly understood what the BungeeCord plugin does and what it **doesn't**. (It can for example **not** block aliases for Bukkit commands!)
 
 - **Step 1.** Install the one and only dependency (if you don't have it already :P)
-  - *(required)* [Click here to download Yamler](http://www.spigotmc.org/resources/yamler.315/) (Configuration framework)
+  - *(required)* [Click here to download Yamler](https://www.spigotmc.org/resources/yamler.315/) (Configuration framework)
 - **Step 2.** Download the plugin
-  - [Please find the download link here](http://www.spigotmc.org/resources/command-blocker-ultimate.296/)
+  - [Please find the download link here](https://www.spigotmc.org/resources/command-blocker-ultimate.296/)
   - The downloaded file will be named something like `CommandBlockerUltimate-(version).jar` and can also be used for Bukkit (see above).
 - **Step 3.** Install the plugin into your BungeeCord's `plugins` folder
 - **Step 4.** Adjust the configuration file to fit your needs
