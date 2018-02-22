@@ -23,14 +23,6 @@ The config starts with defining what to do by default if a command is blocked. Y
 #  Configuration Guide: https://github.com/xxyy/commandblockerultimate/wiki/Configuration-Guide
 #  Get further help at https://github.com/xxyy/commandblockerultimate/issues
 
-
-# Define what commands should be blocked in the following property: (without leading slash)
-# If you specify a command, its aliases will be blocked as well. (Example: 'tell' will also block 'msg', 'bukkit:tell', etc.)
-target-commands:
- - help
- - plugins
- - version
-
 #####################
 ### BLOCK ACTIONS ###
 #####################
@@ -90,11 +82,11 @@ default-tab-block-action:
 ###############
 
 ## This section defines which commands should be blocked.
-what-to-block:
+filters:
 
-  # This is a default filter for example.
-  # For most configurations, this filter should be enough.
-  # An example with further filters is provided in the Configuration Guide.
+  # This is a default filter.
+  # For most configurations, this filter should be sufficient.
+  # Examples with more complex filters are provided in the Configuration Guide.
   # If any values are omitted, the specified defaults are used.
   default:
 
@@ -102,28 +94,25 @@ what-to-block:
     # Default: cmdblock.bypass
     bypass-permission: cmdblock.bypass
 
-    # Whether to prevent tab-completion for commands blocked by this filter.
-    # Note: Requires ProtocolLib!
-    # Default: true
-    prevent-tab: true
-
-    # What strategy to use when blocking tab-complete replies from the server. (in this filter)
-    # true: block all completions returning a targeted command (for example, if /p is typed and /pl is blocked, print error message)
-    # false: just remove blocked commands from list (in the above example, other commands starting with p would still be shown without notice)
-    # Default value: false
-    tab-restrictive-mode: false
-
     # Whether to prevent execution for commands blocked by this filter.
     # Only set this to false if you want to block tab-completion ONLY.
     # Default: true
     prevent-exec: true
-
     # What to do when a blocked command is executed.
     # This follows the same format as the default-block-action section.
     # A more comprehensive example is provided in the Configuration Guide.
     # Default: 'default' (use default-block-action)
     exec-action: 'default'
 
+    # Whether to prevent tab-completion for commands blocked by this filter.
+    # Note: Requires ProtocolLib!
+    # Default: true
+    prevent-tab: true
+    # What strategy to use when blocking tab-complete replies from the server. (in this filter)
+    # true: block all completions returning a targeted command (for example, if /p is typed and /pl is blocked, print error message)
+    # false: just remove blocked commands from list (in the above example, other commands starting with p would still be shown without notice)
+    # Default value: false
+    tab-restrictive-mode: false
     # What to do when a blocked command is tab-completed.
     # This follows the same format as the default-tab-block-action section.
     # A more comprehensive example is provided in the Configuration Guide.
@@ -134,9 +123,10 @@ what-to-block:
     # This is a list, so multiple may be specified.
     # These are processed in order of definition.
     criteria:
-    # This is a criteria
+    # This is a criterion
     # For more advanced configurations, refer to the Configuration Guide.
     - type: set
+      # Commands to block. Plugin prefixes are ignored, so blocking 'tell' also blocks 'bukkit:tell'.
       blocked-commands:
       - help
       - plugins
